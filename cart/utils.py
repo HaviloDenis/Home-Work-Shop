@@ -10,6 +10,7 @@ def sum_product(cookies):
     for id in list_product_id:
         product = Product.query.get(ident= id)
         list_product.append(product)
-
+        
+    print(list_product)
 
     return flask.redirect('/cart')
